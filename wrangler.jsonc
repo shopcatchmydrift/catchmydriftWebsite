@@ -1,0 +1,6 @@
+{
+  // Cloudflare serves everything in the "public" folder as the website.
+  "name": "catchmydriftwebsite",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}
